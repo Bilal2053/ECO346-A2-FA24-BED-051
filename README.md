@@ -26,7 +26,7 @@ Women working stands apart. Its link with every other indicator is close to zero
 
 Chad breaks the pattern. It is the the poorest of my six on almost everything, yet its women-working score is not low. Pakistan and West Bank and Gaza break it the other way, with low women working for their income level.
 
-Small multiples make it easy to compare the shape of each country's profile and to spot the one bar that doesn't fit. They make it hard to compare exact values across countries, because the bars sit in separate panels. They also get crowded if you add more countries.
+Small multiples make it easy to compare the shape of each country's profile and to spot the one bar that doesn't fit. They make it hard to compare exact values across countries, because the bars sit in separate panels. They also get crowded if you add more countries. also adding Women working brings in new information and reshuffles countries
 
 ## Question 3: Israel, four views
 
@@ -38,7 +38,7 @@ The log chart is better for growth because it shows percent change: a straight l
 
 1973 is the usual break point in growth studies, the end of the fast post-war boom, so it splits the story into before and after. A different base year only moves where the line equals 100 and rescales the numbers. The shape stays the same.
 
-The two trend lines differ at the end because both are weakest at the edges. The moving average has fewer years to use and stops early. The HP trend has data on only one side, so a shock like 2020 pulls it.
+The two trend lines differ at the end because both are weakest at the edges. The moving average has fewer years to use and stops at 2020. The HP trend has data on only one side and runs to 2022, so a shock like 2020 pulls it.
 
 ## Question 4: World trajectories
 
